@@ -1,0 +1,38 @@
+.container {
+    background-color: #2a1e16;
+    width: 100%;
+    height: 2500px;
+    color:antiquewhite;
+}
+
+b {
+    color: aqua;
+    font-family: serif;
+    font-size: 20px;
+}
+
+.toptable {
+    margin-left: 150px;
+}
+
+th,td {
+    width: 200px;
+    height: 50px;
+    border: solid bisque 1px;
+    text-align: center;
+}
+
+th {
+    color: rgb(255, 217, 0);
+    font-size: 20px;
+}
+.oneteen {
+    background-color: #896851;
+    align-items: center;
+    text-align: center;
+}
+
+.myscore {
+    color: rgb(0, 255, 30);
+    font-size: 40px;
+}
